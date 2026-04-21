@@ -1,0 +1,63 @@
+════════════════════════════════════════════════════════════════════
+🚀 INSTRUCCIONES PARA HACER PUSH A GITHUB (MUY SIMPLE)
+════════════════════════════════════════════════════════════════════
+
+PASO 1: Genera tu Token (5 minutos)
+──────────────────────────────────
+1. Abre en navegador: https://github.com/settings/tokens
+2. Click: "Generate new token" → "Generate new token (classic)"
+3. Nombre: "forest-carbon-inventory"
+4. Marca:
+   ☑ repo (acceso completo)
+5. Click "Generate token"
+6. COPIA el código que aparece (es tu token)
+7. GUÁRDALO en un lugar seguro
+
+
+PASO 2: Ejecuta estos 3 comandos en PowerShell
+───────────────────────────────────────────────
+
+Abre PowerShell (como usuario normal, no admin)
+
+Copia-pega esto (línea por línea):
+
+    cd "C:\Users\Adrián\repos\forest-carbon-inventory"
+
+    git remote add origin https://github.com/adeltor11/forest-carbon-inventory.git
+
+    git branch -M main
+
+    git push -u origin main
+
+
+Cuando pida credenciales:
+- Username: adeltor11
+- Password: [PEGA AQUÍ TU TOKEN]
+
+Si todo va bien, verás:
+    [new branch] main -> main
+
+
+PASO 3: Verifica que sea Público
+─────────────────────────────────
+1. Ve a: https://github.com/adeltor11/forest-carbon-inventory
+2. Click Settings (engranaje)
+3. Busca "Visibility"
+4. Debe decir "Public" (no Private)
+5. Si dice "Private", click "Change visibility" → "Public"
+
+
+LISTO! 🎉
+───────
+Las skills están publicadas y son accesibles para todos:
+https://github.com/adeltor11/forest-carbon-inventory
+
+════════════════════════════════════════════════════════════════════
+¿PREGUNTAS?
+
+1. Verifica que tu token es válido
+2. Lee GITHUB_SETUP.md para más detalles
+3. Asegúrate de tener internet
+4. Que tu usuario sea "adeltor11"
+
+════════════════════════════════════════════════════════════════════
